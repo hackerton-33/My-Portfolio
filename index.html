@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Richmond Gallardo - IT Student & Web Developer. Building clean, functional, and user-friendly web solutions.">
+    <title>Richmond Gallardo | Web Developer & IT Student</title>
+    <link rel="stylesheet" href="styles_advanced.css">
+</head>
+<body>
+    <!-- Spider Web Canvas -->
+    <canvas id="spiderWebCanvas"></canvas>
+    
+    <!-- Animated Background Elements -->
+    <div class="floating-element float-1"></div>
+    <div class="floating-element float-2"></div>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">Portfolio</div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-glass-card">
+            <div class="hero-content">
+                <div class="hero-greeting">Welcome</div>
+                <h1 class="hero-title">Richmond Gallardo</h1>
+                <p class="hero-role">IT Student & Web Developer</p>
+                <p class="hero-description">I design and build clean, functional web experiences with a focus on usability and simplicity.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div>
+                    <h2 class="section-title">About</h2>
+                </div>
+                <p class="about-text">
+                    I'm an Information Technology student with a passion for building practical, user-focused web applications. 
+                    I enjoy turning ideas into clean, efficient digital solutions while continuously learning modern technologies 
+                    and best practices in web development.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-group">
+                    <h3 class="skill-group-title">Frontend</h3>
+                    <ul class="skill-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript (Vanilla)</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title">Backend & Data</h3>
+                    <ul class="skill-list">
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title">Networking & Systems</h3>
+                    <ul class="skill-list">
+                        <li>Network Fundamentals</li>
+                        <li>Cisco Packet Tracer</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title">Tools</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Bloomcart – Flower Shop Website</h3>
+                    </div>
+                    <p class="project-description">
+                        A responsive website designed for a flower shop, focusing on clean UI and easy product browsing.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">Live Demo</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Well Fuel Bar Ordering System</h3>
+                    </div>
+                    <p class="project-description">
+                        A simple web-based ordering system for a fuel bar business, designed to streamline orders and improve customer experience.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">Live Demo</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Emergency Communication Network</h3>
+                    </div>
+                    <p class="project-description">
+                        A network design project created using Cisco Packet Tracer that simulates emergency communication between a police station and residential buildings.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Cisco Packet Tracer</span>
+                        <span class="tech-tag">Network Design</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">View Details</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Blogsphere</h3>
+                    </div>
+                    <p class="project-description">
+                        A web-based blogging platform that allows users to create, manage, and publish blog posts through a clean and user-friendly interface.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">Live Demo</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Tracking System</h3>
+                    </div>
+                    <p class="project-description">
+                        A tracking system designed to monitor records, statuses, and updates in real time for better organization and reporting.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">Live Demo</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Gym Store</h3>
+                    </div>
+                    <p class="project-description">
+                        An e-commerce website for gym equipment and supplements featuring product listings and basic shopping functionality.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn">Live Demo</a>
+                        <a href="https://github.com/hackerton-33" class="project-btn secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-intro">Interested in working together or learning more?</p>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:gallardorichmond76@email.com">gallardorichmond76@email.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Connect With Me</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/hackerton-33" target="_blank" rel="noopener" class="social-link">GitHub</a>
+                            <a href="https://linkedin.com/in/gallardo-richmond-p-9649113a9" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Richmond Gallardo. All rights reserved. | IT student passionate about building clean, functional, and user-focused web applications.</p>
+        </div>
+    </footer>
+
+    <script src="spider-web.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
